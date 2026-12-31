@@ -1,0 +1,1 @@
+export function sample(){const p=[];for(let i=0;i<=300;i++){const a=i/300*6.283;p.push({lat:43.51+.012*Math.sin(a)+.002*Math.sin(5*a),lon:-79.88+.018*Math.cos(a)+.002*Math.cos(3*a),ele:200+20*Math.sin(2*a),t:i*10000,hr:145+12*Math.sin(3*a),cad:85,pow:null,temp:null})}return p}
