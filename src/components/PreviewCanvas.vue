@@ -54,9 +54,10 @@ function move(e) {
 const up = e => { points.delete(e.pointerId); gap = 0 }
 
 function save(blob, name) {
+  const url = URL.createObjectURL(blob)
   const a = document.createElement('a')
-  a.href = URL.createObjectURL(blob); a.download = name; a.click()
-  setTimeout(() => URL.revokeObjectURL(a.href), 1000)
+  a.href = url; a.download = name; a.click()
+  setTimeout(() => URL.revokeObjectURL(url), 1000)
   S.msg = 'Export ready: ' + name
 }
 function saveImage() { draw(1); c.value.toBlob(b => save(b, 'kineoframe.png')) }

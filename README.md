@@ -1,15 +1,13 @@
 # KineoFrame
 Vue 3 + Vite. Turns a GPX activity into photo and video overlays.
 
-Use Node.js 26 (current LTS). Supported versions are `^20.19.0 || >=22.12.0`.
-
     npm install
     npm run dev      # add -- --host to open it from a phone on the same Wi-Fi
     npm run build    # static site in dist/
 
 Not included yet: Garmin sign-in and Android packaging.
 
-## Strava
+## Strava (Node 20.6+)
 1. In Strava's API settings, set "Authorization Callback Domain" to your domain (no https://).
 2. `cp env.example .env`, fill it in, then `chmod 600 .env`.
 3. `npm install && npm run build && npm start`

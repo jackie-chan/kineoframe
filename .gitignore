@@ -1,0 +1,8 @@
+
+dist/
+
+.env
+
+.nvmrc
+
+node_modules/

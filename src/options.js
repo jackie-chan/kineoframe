@@ -25,6 +25,38 @@ export default {
     [
       "#0A192F",
       "Deep Navy"
+    ],
+    [
+      "#FFD23F",
+      "Sunshine"
+    ],
+    [
+      "#FF8C1A",
+      "Orange"
+    ],
+    [
+      "#FF5A5F",
+      "Coral"
+    ],
+    [
+      "#E11D48",
+      "Red"
+    ],
+    [
+      "#FF4FA3",
+      "Pink"
+    ],
+    [
+      "#8B5CF6",
+      "Purple"
+    ],
+    [
+      "#38BDF8",
+      "Sky"
+    ],
+    [
+      "#000000",
+      "Black"
     ]
   ],
   "font": [
