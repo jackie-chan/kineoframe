@@ -27,7 +27,8 @@ onMounted(refresh)
   <h2>Strava</h2>
   <div class="row">
     <!-- Replace with Strava's official button image before launch -->
-    <a v-if="!list" href="/auth/start">Connect with Strava</a>
+    <!-- <a v-if="!list" href="/auth/start">Connect with Strava</a> -->
+    <a v-if="!list" href="/auth/start"><img src="/btn_strava_connect_with_orange.png" alt="Connect with Strava"></a>
     <template v-else>
       <select aria-label="Strava activity" :value="current" @change="pick($event.target.value)">
         <option value="" disabled>Choose an activity</option>
