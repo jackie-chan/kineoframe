@@ -38,5 +38,5 @@ onMounted(refresh)
       <a v-if="current" :href="'https://www.strava.com/activities/' + current" target="_blank" rel="noopener">View on Strava</a>
     </template>
   </div>
-  <p>Powered by Strava</p>
+  <!-- <p>Powered by Strava</p> -->
 </template>
